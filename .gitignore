@@ -1,0 +1,56 @@
+# Archivos de prueba y datos
+AC-DC/
+*.mp3
+*.wav
+*.flac
+
+# Reportes generados
+ratings_report.json
+ratings.json
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Entorno virtual
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de datos ejemplo (mantener estructura pero excluir datos)
+.env
+.env.local
+*.bak
+
+# Logs
+*.log
